@@ -206,7 +206,10 @@
 /*   of a floating exception due to overflow.  Finally, it is much faster    */
 /*   than single precision on 64-bit architectures like the DEC Alpha.  I    */
 /*   recommend double precision unless you want to generate a mesh for which */
-/*   you do not have enough memory.                                          */
+/*   you do not have enough memory.    */
+
+// Please use ANSI declarators
+#define ANSI_DECLARATORS
 
 /* #define SINGLE */
 
@@ -233,7 +236,7 @@
 /*   TRILIBRARY symbol.  Read the file triangle.h for details on how to call */
 /*   the procedure triangulate() that results.                               */
 
-/* #define TRILIBRARY */
+#define TRILIBRARY
 
 /* It is possible to generate a smaller version of Triangle using one or     */
 /*   both of the following symbols.  Define the REDUCED symbol to eliminate  */
@@ -245,8 +248,8 @@
 /*   generating an object library (triangle.o) by defining the TRILIBRARY    */
 /*   symbol.                                                                 */
 
-/* #define REDUCED */
-/* #define CDT_ONLY */
+#define REDUCED
+#define CDT_ONLY
 
 /* On some machines, my exact arithmetic routines might be defeated by the   */
 /*   use of internal extended precision floating-point registers.  The best  */
@@ -267,7 +270,7 @@
 /*   available as Section 6.6 of my dissertation).                           */
 
 /* #define CPU86 */
-/* #define LINUX */
+#define LINUX
 
 #define INEXACT /* Nothing */
 /* #define INEXACT volatile */

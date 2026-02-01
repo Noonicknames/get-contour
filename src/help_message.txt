@@ -1,0 +1,10 @@
+Convert 2D point-value data into contour line data.
+
+Usage:
+    get-contour <source-file> <output-file>           
+    get-contour stdin <output-file>                   Treat the content fed into standard in as the input file content.
+    get-contour <source-file> stdout                  Output to standard out.
+    get-contour                                       Equivalent to get-contour stdin stdout
+
+    get-contour help                                  Print out this help message.
+    get-contour helpformat                            Print a help message clarifying the supported input and output data formats.

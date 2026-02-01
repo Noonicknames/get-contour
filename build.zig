@@ -41,11 +41,13 @@ pub fn build(b: *std.Build) void {
         .target = target,
         // .link_libc = true,
         .link_libcpp = true,
+        .optimize = optimize,
     });
 
     mod.addCSourceFile(.{
         .file = b.path("src/c_src/triangle.cpp"),
-        .flags = &[_][]const u8{ "-DTRILIBRARY", "-DREAL=double", "-DANSI_DECLARATORS" },
+        .language = .cpp,
+        .flags = &[_][]const u8{"-O3"},
     });
 
     mod.addIncludePath(b.path("src/c_src"));
